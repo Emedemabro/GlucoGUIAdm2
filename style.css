@@ -91,3 +91,8 @@
 .related-presentation summary small{margin-left:0;color:#5a7773;opacity:1}
 .related-presentation .clinical-extra-content a{overflow-wrap:anywhere}
 .related-presentation{scroll-margin-top:18px}
+
+/* 6.73: foco del buscador y accesibilidad del panel de pestañas. */
+.search:focus-within{outline:3px solid #126d70;outline-offset:3px}
+#med-detail-panel:focus-visible{outline:2px solid #126d70;outline-offset:4px;border-radius:8px}
+.clinical-block[id]{scroll-margin-top:25px}

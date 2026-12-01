@@ -1,3 +1,8 @@
+FarmaDM2 6.73 — CANDIDATA DE CONSOLIDACIÓN · 01-12-2026
+Base 6.72.2, copiada sin sobrescribir. Ver documentacion/Cambios_v6.73_consolidacion.md y documentacion/Fuentes_sin_URL_v6.73.csv.
+NO validada clínicamente en forma integral.
+
+--- HISTORIAL CONSERVADO ---
 FarmaDM2 6.72.2 — CANDIDATA 27-11-2026.
 Base: copia 6.72.1 del autor. Se corrigieron los campos visibles de cuatro estudios
 ya existentes en la ficha de tirzepatida y se completaron consejos complementarios
